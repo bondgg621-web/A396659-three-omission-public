@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install fixed Lean toolchain and retrieve Mathlib cache
         uses: leanprover/lean-action@v1
@@ -27,7 +27,6 @@ jobs:
           build: true
           axiom-audit: true
           axiom-audit-allow: propext,Classical.choice,Quot.sound
-          axiom-audit-root: A396659Formal
 
       - name: Reject proof shortcuts and custom source axioms
         shell: bash
