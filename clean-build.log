@@ -1,0 +1,187 @@
+ℹ [2241/2283] Built Algebra
+info: ././././Algebra.lean:12:0: 'A396659.numerator_identity' depends on axioms: [propext, Quot.sound]
+ℹ [2242/2283] Built LastExit
+info: ././././LastExit.lean:93:0: 'A396659Trail.exit_index_lt' depends on axioms: [propext, Quot.sound]
+info: ././././LastExit.lean:94:0: 'A396659Trail.exit_increases' depends on axioms: [propext, Quot.sound]
+info: ././././LastExit.lean:95:0: 'A396659Trail.last_exit_reaches_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2243/2283] Built QueueCounting
+info: ././././QueueCounting.lean:70:0: 'A396659Counting.queueAt_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QueueCounting.lean:71:0: 'A396659Counting.queue_family_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QueueCounting.lean:72:0: 'A396659Counting.fixedLast_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QueueCounting.lean:73:0: 'A396659Counting.fixedLast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QueueCounting.lean:74:0: 'A396659Counting.fixedLast_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2244/2283] Built Support
+info: ././././Support.lean:260:0: 'A396659General.four_counts_bound' depends on axioms: [propext, Quot.sound]
+info: ././././Support.lean:261:0: 'A396659General.count_at_least' depends on axioms: [propext, Quot.sound]
+info: ././././Support.lean:262:0: 'A396659General.no_four_nonstart' depends on axioms: [propext, Quot.sound]
+info: ././././Support.lean:263:0: 'A396659General.support_length_le' depends on axioms: [propext, Quot.sound]
+info: ././././Support.lean:264:0: 'A396659General.relabel_bound' depends on axioms: [propext, Quot.sound]
+info: ././././Support.lean:265:0: 'A396659General.relabel_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Support.lean:266:0: 'A396659General.normalize_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Support.lean:267:0: 'A396659General.normalize_bounds' depends on axioms: [propext, Quot.sound]
+info: ././././Support.lean:268:0: 'A396659General.normalize_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2245/2283] Built DirectedTreePort
+info: ././././DirectedTreePort.lean:162:0: 'A396659Counting.MatrixTreePort.matrix_tree_parent_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2246/2283] Built Residual
+info: ././././Residual.lean:83:0: 'A396659Trail.walk_flow' depends on axioms: [propext, Quot.sound]
+info: ././././Residual.lean:84:0: 'A396659Trail.no_premature_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2247/2283] Built TableAlgebra
+info: ././././TableAlgebra.lean:36:0: 'A396659.closed_rows' depends on axioms: [propext, Quot.sound]
+info: ././././TableAlgebra.lean:37:0: 'A396659.open_rows' depends on axioms: [propext, Quot.sound]
+ℹ [2248/2283] Built Greedy
+info: ././././Greedy.lean:244:0: 'A396659Trail.parent_lastExit' depends on axioms: [propext, Quot.sound]
+info: ././././Greedy.lean:245:0: 'A396659Trail.trail_parent_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Greedy.lean:246:0: 'A396659Trail.greedy_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Greedy.lean:247:0: 'A396659Trail.outgoing_unique_walk' depends on axioms: [propext]
+info: ././././Greedy.lean:248:0: 'A396659Trail.ordered_queues_unique_trail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Greedy.lean:249:0: 'A396659Trail.pop_some' depends on axioms: [propext, Quot.sound]
+info: ././././Greedy.lean:250:0: 'A396659Trail.greedy_spec' depends on axioms: [propext, Quot.sound]
+ℹ [2249/2283] Built LowRank
+info: ././././LowRank.lean:53:0: 'A396659Counting.base_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LowRank.lean:54:0: 'A396659Counting.base_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LowRank.lean:55:0: 'A396659Counting.lowrank_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2250/2283] Built Collision
+info: ././././Collision.lean:74:0: 'A396659Trail.last_split_unique' depends on axioms: [propext, Quot.sound]
+info: ././././Collision.lean:75:0: 'A396659Trail.repeat_choices' depends on axioms: [propext, Quot.sound]
+info: ././././Collision.lean:76:0: 'A396659Trail.missing_balance' depends on axioms: [propext, Quot.sound]
+info: ././././Collision.lean:77:0: 'A396659Trail.three_missing_all_visited' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2251/2283] Built Target
+info: ././././Target.lean:218:0: 'A396659Trail.prefixes_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Target.lean:219:0: 'A396659Trail.endpoint_eq' does not depend on any axioms
+info: ././././Target.lean:220:0: 'A396659Trail.three_value' depends on axioms: [propext, Quot.sound]
+info: ././././Target.lean:221:0: 'A396659Trail.collisionWalks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Target.lean:222:0: 'A396659Trail.collisionWalks_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2252/2283] Built Shapes
+info: ././././Shapes.lean:40:0: 'A396659.tripleCount' does not depend on any axioms
+info: ././././Shapes.lean:41:0: 'A396659.admissibleCount' does not depend on any axioms
+info: ././././Shapes.lean:42:0: 'A396659.reprCount' does not depend on any axioms
+info: ././././Shapes.lean:43:0: 'A396659.reprAdmissible' does not depend on any axioms
+info: ././././Shapes.lean:44:0: 'A396659.reprUniqueCover' does not depend on any axioms
+ℹ [2253/2283] Built TrailCounting
+info: ././././TrailCounting.lean:209:0: 'A396659Counting.fixed_tree_trail_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TrailCounting.lean:210:0: 'A396659Counting.assemble_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TrailCounting.lean:211:0: 'A396659Counting.pNat_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2254/2283] Built OrbitData
+info: ././././OrbitData.lean:39:0: 'A396659.row_data_check' does not depend on any axioms
+ℹ [2255/2283] Built AllTreesCounting
+info: ././././AllTreesCounting.lean:142:0: 'A396659Counting.euler_count_by_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2256/2283] Built FixedCollisionCounting
+info: ././././FixedCollisionCounting.lean:50:0: 'A396659Counting.fixedCollision_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2257/2283] Built TreeBridge
+info: ././././TreeBridge.lean:112:0: 'A396659Counting.tree_card_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2258/2283] Built MissingMatrix
+info: ././././MissingMatrix.lean:133:0: 'A396659Counting.small_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MissingMatrix.lean:134:0: 'A396659Counting.small_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MissingMatrix.lean:135:0: 'A396659Counting.reduced_missing_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2259/2283] Built RowBridge
+info: ././././RowBridge.lean:94:0: 'A396659.row_bridge_1' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:95:0: 'A396659.row_bridge_2' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:96:0: 'A396659.row_bridge_3' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:97:0: 'A396659.row_bridge_4' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:98:0: 'A396659.row_bridge_5' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:99:0: 'A396659.row_bridge_6' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:100:0: 'A396659.row_bridge_7' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:101:0: 'A396659.row_bridge_8' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:102:0: 'A396659.row_bridge_9' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:103:0: 'A396659.row_bridge_10' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:104:0: 'A396659.row_bridge_11' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:105:0: 'A396659.row_bridge_12' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:106:0: 'A396659.row_bridge_13' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:107:0: 'A396659.row_bridge_14' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:108:0: 'A396659.row_bridge_15' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:109:0: 'A396659.row_bridge_16' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:110:0: 'A396659.row_bridge_17' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:111:0: 'A396659.row_bridge_18' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:112:0: 'A396659.row_bridge_19' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:113:0: 'A396659.row_bridge_20' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:114:0: 'A396659.row_bridge_21' depends on axioms: [propext, Quot.sound]
+info: ././././RowBridge.lean:115:0: 'A396659.row_bridge_22' depends on axioms: [propext, Quot.sound]
+ℹ [2260/2283] Built ShapeDet
+info: ././././ShapeDet.lean:380:0: 'A396659Counting.shape_det_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:381:0: 'A396659Counting.shape_det_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:382:0: 'A396659Counting.shape_det_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:383:0: 'A396659Counting.shape_det_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:384:0: 'A396659Counting.shape_det_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:385:0: 'A396659Counting.shape_det_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:386:0: 'A396659Counting.shape_det_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:387:0: 'A396659Counting.shape_det_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:388:0: 'A396659Counting.shape_det_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:389:0: 'A396659Counting.shape_det_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:390:0: 'A396659Counting.shape_det_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:391:0: 'A396659Counting.shape_det_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:392:0: 'A396659Counting.shape_det_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:393:0: 'A396659Counting.shape_det_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:394:0: 'A396659Counting.shape_det_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:395:0: 'A396659Counting.shape_det_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:396:0: 'A396659Counting.shape_det_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:397:0: 'A396659Counting.shape_det_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:398:0: 'A396659Counting.shape_det_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:399:0: 'A396659Counting.shape_det_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:400:0: 'A396659Counting.shape_det_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ShapeDet.lean:401:0: 'A396659Counting.shape_det_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2261/2283] Built Ordered
+info: ././././Ordered.lean:9:0: 'A396659.ordered_cover' does not depend on any axioms
+ℹ [2262/2283] Built Bridge
+info: ././././Bridge.lean:81:0: 'A396659General.normalized_unique_catalog' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2263/2283] Built Partition
+info: ././././Partition.lean:115:0: 'A396659Trail.complete_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Partition.lean:116:0: 'A396659Trail.complement_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Partition.lean:117:0: 'A396659Trail.prefix_missing_catalog' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2264/2283] Built Degrees
+info: ././././Degrees.lean:100:0: 'A396659Trail.three_missing_tail_le_two' depends on axioms: [propext, Quot.sound]
+info: ././././Degrees.lean:101:0: 'A396659Trail.retained_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Degrees.lean:102:0: 'A396659Trail.outD_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Degrees.lean:103:0: 'A396659Trail.inD_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2265/2283] Built MissingSum
+info: ././././MissingSum.lean:184:0: 'A396659Counting.collision_count_by_missing_trees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MissingSum.lean:185:0: 'A396659Counting.state_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MissingSum.lean:186:0: 'A396659Counting.forgetMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2266/2283] Built CountDetBridge
+info: ././././CountDetBridge.lean:69:0: 'A396659Counting.tree_card_small_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2267/2283] Built KernelSymmetry
+info: ././././KernelSymmetry.lean:32:0: 'A396659Counting.kernel_det_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././KernelSymmetry.lean:33:0: 'A396659Counting.kernel_det_reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2268/2283] Built NormalizeKernel
+info: ././././NormalizeKernel.lean:62:0: 'A396659Counting.normalized_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././NormalizeKernel.lean:63:0: 'A396659Counting.normalized_tuple_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2269/2283] Built SupportCount
+info: ././././SupportCount.lean:43:0: 'A396659Counting.support_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportCount.lean:44:0: 'A396659Counting.support_choice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2270/2283] Built RelabelPattern
+info: ././././RelabelPattern.lean:64:0: 'A396659Counting.relabel_degrees' depends on axioms: [propext, Quot.sound]
+info: ././././RelabelPattern.lean:65:0: 'A396659Counting.relabel_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2271/2283] Built FactorialWeight
+info: ././././FactorialWeight.lean:131:0: 'A396659Counting.normalized_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FactorialWeight.lean:132:0: 'A396659Counting.factorial_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FactorialWeight.lean:133:0: 'A396659Counting.fact_prod_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2272/2283] Built PatternTransport
+info: ././././PatternTransport.lean:123:0: 'A396659Counting.sameCardPatternEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PatternTransport.lean:124:0: 'A396659Counting.mapPattern_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2273/2283] Built StatePattern
+info: ././././StatePattern.lean:125:0: 'A396659Counting.supportPatternEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StatePattern.lean:126:0: 'A396659Counting.fromPattern_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StatePattern.lean:127:0: 'A396659Counting.fromPattern_toPattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2274/2283] Built PatternWeight
+info: ././././PatternWeight.lean:97:0: 'A396659Counting.patWeight_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2275/2283] Built ActualWeight
+info: ././././ActualWeight.lean:58:0: 'A396659Counting.normalized_eq_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2276/2283] Built PatternSum
+info: ././././PatternSum.lean:104:0: 'A396659Counting.normalized_by_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2277/2283] Built FiniteCatalog
+info: ././././FiniteCatalog.lean:68:0: 'A396659Counting.catalogEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2278/2283] Built FinalAlgebra
+info: ././././FinalAlgebra.lean:32:0: 'A396659Counting.final_rank_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2279/2283] Built RawCases
+info: ././././RawCases.lean:90:0: 'A396659Counting.rawWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2280/2283] Built RawList
+info: ././././RawList.lean:78:0: 'A396659Counting.totalPattern_rawList' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RawList.lean:79:0: 'A396659Counting.raw_catalog' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2281/2283] Built RankEvaluation
+info: ././././RankEvaluation.lean:437:0: 'A396659Counting.rank_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEvaluation.lean:438:0: 'A396659Counting.rank_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEvaluation.lean:439:0: 'A396659Counting.rank_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEvaluation.lean:440:0: 'A396659Counting.rank_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2282/2283] Built MainTheorem
+info: ././././MainTheorem.lean:41:0: 'A396659Counting.A396659_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MainTheorem.lean:42:0: 'A396659Counting.A396659_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

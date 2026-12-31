@@ -1,0 +1,17 @@
+def A396659Trail.T : ℕ → ℕ → ℕ :=
+fun n k => (A396659Trail.collisionWalks n k).length
+def A396659Trail.validCollision : ℕ → ℕ → List A396659Trail.Arc → Prop :=
+fun n k W =>
+  k ≠ 0 ∧
+    ∃ U t w,
+      W = U ++ [(t, w)] ∧
+        A396659Trail.validPrefix n (k - 1) 0 [] U ∧
+          A396659Trail.Walk 0 U t ∧ (t, w) ∈ U ∧ ∀ v < n, v = 0 ∨ A396659Trail.visited U v
+def A396659Trail.targetStatement : Prop :=
+∀ (n : ℕ),
+  3 ≤ n →
+    ↑(A396659Trail.T n (n * n - 2)) * ↑n ^ 2 * (↑n - 1) =
+      ↑(A396659Trail.fact n) ^ n * (4 * ↑n ^ 3 - 17 * ↑n ^ 2 + 25 * ↑n - 13)
+A396659Counting.A396659_target : A396659Trail.targetStatement
+'A396659Counting.A396659_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A396659Counting.A396659_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]

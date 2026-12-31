@@ -1,0 +1,52 @@
+name: Lean verification
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install fixed Lean toolchain and retrieve Mathlib cache
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          use-github-cache: true
+          build: true
+          axiom-audit: true
+          axiom-audit-allow: propext,Classical.choice,Quot.sound
+          axiom-audit-root: A396659Formal
+
+      - name: Reject proof shortcuts and custom source axioms
+        shell: bash
+        run: |
+          set -euo pipefail
+          if grep -RInE --include='*.lean' '(^|[^[:alnum:]_])(sorry|admit|native_decide)([^[:alnum:]_]|$)' .; then
+            echo 'Forbidden proof shortcut found.' >&2
+            exit 1
+          fi
+          if grep -RInE --include='*.lean' '^[[:space:]]*axiom[[:space:]]+' .; then
+            echo 'Custom source axiom found.' >&2
+            exit 1
+          fi
+
+      - name: Review final theorem and axiom report
+        shell: bash
+        run: |
+          set -euo pipefail
+          review_log="$RUNNER_TEMP/A396659-review.log"
+          lake env lean Review.lean 2>&1 | tee "$review_log"
+          grep -F "'A396659Counting.A396659_target' depends on axioms: [propext, Classical.choice, Quot.sound]" "$review_log"
+          grep -F "'A396659Counting.A396659_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]" "$review_log"
