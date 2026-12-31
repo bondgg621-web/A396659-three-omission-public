@@ -33,13 +33,16 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if grep -RInE --include='*.lean' '(^|[^[:alnum:]_])(sorry|admit|native_decide)([^[:alnum:]_]|$)' .; then
-            echo 'Forbidden proof shortcut found.' >&2
-            exit 1
-          fi
-          if grep -RInE --include='*.lean' '^[[:space:]]*axiom[[:space:]]+' .; then
-            echo 'Custom source axiom found.' >&2
-            exit 1
+          mapfile -t lean_files < <(git ls-files '*.lean')
+          if ((${#lean_files[@]})); then
+            if grep -nHE '(^|[^[:alnum:]_])(sorry|admit|native_decide)([^[:alnum:]_]|$)' "${lean_files[@]}"; then
+              echo 'Forbidden proof shortcut found in tracked source.' >&2
+              exit 1
+            fi
+            if grep -nHE '^[[:space:]]*axiom[[:space:]]+' "${lean_files[@]}"; then
+              echo 'Custom source axiom found in tracked source.' >&2
+              exit 1
+            fi
           fi
 
       - name: Review final theorem and axiom report
