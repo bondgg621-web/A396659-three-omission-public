@@ -27,6 +27,7 @@ jobs:
           build: true
           axiom-audit: true
           axiom-audit-allow: propext,Classical.choice,Quot.sound
+          axiom-audit-root: MainTheorem
 
       - name: Reject proof shortcuts and custom source axioms
         shell: bash

@@ -1,4 +1,4 @@
-5c05e0edcefd71964b3fe90219750acb4ab8ce2b357e25bddd09a83e5bc4e773  ./.github/workflows/lean.yml
+d70f7440f5704b660bf322723f92641fc02a8f93dfcd26a014735a29f529d61a  ./.github/workflows/lean.yml
 9831b4e7993d90e835fb9d3d134f763a557b6e3ba65dbb6c2a1ae994541f87ec  ./中文说明.md
 dd13ab532c9ce6ca97a01eeb8d9507e988d4e0ca8efede95cc2e5b7b82dd2c0e  ./ActualWeight.lean
 2c911991f4eadce839c9f2d2a4f1e3740c40a8b23da85c7958781a04b13ed274  ./AI-DISCLOSURE.md
